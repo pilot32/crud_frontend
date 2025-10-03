@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:frontend/create.dart';
+import 'package:frontend/display.dart';
 
 class HomePage extends StatefulWidget {
   @override
@@ -89,7 +90,9 @@ class HomePageState extends State<HomePage> {
                           SizedBox(
                             width: 200, 
                             child: ElevatedButton.icon(
-                              onPressed: () {},
+                              onPressed: () {
+                                Navigator.of(context).push(MaterialPageRoute(builder: (_)=>displayScreen()));
+                              },
                               icon: const Icon(Icons.arrow_forward, color: Colors.white),
                               label: const Text("READ", style: labelStyle),
                               style: buttonStyle,
